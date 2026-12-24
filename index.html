@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>A Little Diary for Bangaram 💗</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="diary-container">
+
+        <h1>My Dearest Bangaram! 💗</h1>
+
+        <p class="subtitle">
+            A small message for my bujjikonda😘, filled with love,
+            just for you... 🌷
+        </p>
+
+
+<!-- Floating Decorations -->
+<div class="floating-decorations" aria-hidden="true">
+    <span>💗</span>
+    <span>🌸</span>
+    <span>💕</span>
+    <span>🌷</span>
+    <span>💖</span>
+    <span>🦋</span>
+    <span>💗</span>
+    <span>🌸</span>
+</div>
+
+
+<!-- Diary Welcome Screen -->
+<div id="welcomeScreen">
+    <div class="envelope">
+        <div class="envelope-heart">💌</div>
+        <h2>A Little Surprise For You!</h2>
+        <p>Someone made a little diary just for you. 🌷</p>
+        <button id="openDiaryButton">Open My Diary 💗</button>
+    </div>
+</div>
+
+
+        <div class="diary-cover">
+
+            <h2>Our Little World 💗</h2>
+
+            <p>
+                A few words from my heart
+                to my favourite person. 💝 🧿A tiny world of memories, smiles,
+    beautiful moments, understanding and endless love. 🌷
+
+
+
+            </p>
+
+            <div class="scrapbook">
+
+    <img src="data:image/jpeg;base64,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" alt="Flower decoration">
+
+    <img src="data:image/jpeg;base64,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" alt="Dudu and Bubu">
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt5BjfGrPjzvzL3Ogtupgw3Auq60c4VYaCMgRctOzIWQ&s=10" alt="Dudu and Bubu hugging">
+
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV6Q-lDi0pk6iKpx-wUhdzNYQLFCKPR7L6geU361mQiA&s=10" alt="Dudu and Bubu hugging">
+
+</div>
+
+           
+
+
+
+</div>
+
+<p class="love-text">
+    Love uhhhhhh 3000 😘
+</p>
+
+<!-- Emotional Letter Section -->
+
+<section class="letter-section">
+
+    <h2>🌷 A Little Letter For You 💗</h2>
+
+    <p class="letter-subtitle">
+        Some feelings are difficult to express,
+        so I am writing them here. 💌
+    </p>
+
+    <div class="letter-paper">
+
+        <h3>My Dearest Bangaram, 💝</h3>
+
+        <p>
+            First of all, I want you to know that
+            you are someone very special to me.
+            Sometimes I may not express my feelings
+            properly, but that doesn't mean I don't care. 🥺💗
+        </p>
+
+        <p>
+            Today, when you asked me whether I would
+            come and meet you, I said NO. Maybe you
+            expected a different answer, and I understand
+            if you felt disappointed.
+        </p>
+
+        <p>
+            But Bangaram, please don't misunderstand
+            my answer. Not being able to meet you today
+            doesn't mean I don't want to spend time with you.
+            🫂
+        </p>
+
+        <p>
+            I hope we get another beautiful opportunity
+            to meet, talk, laugh and create more memories
+            together. 🌷....malli kaludham le mohan 😔 chala badhesthundhi .....
+        </p>
+
+        <p class="letter-ending">
+            Sending you the biggest virtual hug!
+            😘🫂💝🧿
+        </p>
+
+        <h3 class="signature">
+            Yours with lots of love 💗
+        </h3>
+
+    </div>
+
+</section>
+
+
+
+<!-- Secret Message Section -->
+
+<section class="secret-section">
+
+    <h2>A Little Secret For You 💌</h2>
+
+    <p class="secret-subtitle">
+        I have something special to tell you...
+        Open it when you're ready! 🥺💗
+    </p>
+
+    <button id="secretButton">
+        Open My Secret 💗
+    </button>
+
+    <div id="secretMessage" class="secret-message">
+
+        <h3>Hey Bangaram! 🧿</h3>
+
+        <p>
+            Na bangaram ki sorry....nenu em kavali ani cheyaledhu😔 naku em prema thaggi poledhu..❤️inka peruguthundhi..nike prema ledhu em ledhu😼...ninnu entha miss avthunnano niku ardham kavatledhu😝🫤🫤😕. 💗
+        </p>
+
+        <p>
+            Thank you for being part of my little
+            world. I hope we create many more
+            beautiful memories together. 🌷
+        </p>
+
+        <h3>Love uhhhhhh 3000! 😘</h3>
+
+    </div>
+
+</section>
+
+
+<!-- Beautiful Memories Section -->
+
+<section class="memories-section">
+
+    <h2>Our Beautiful Memories 📸</h2>
+
+    <p class="memories-subtitle">
+        Little moments, endless happiness
+        and a world full of cuteness. 💗
+    </p>
+
+    <div class="memory-gallery">
+
+        <div class="memory-card">
+            <div class="memory-art">🪄😘🧿</div>
+            <h3>Our Little World</h3>
+            <p>A tiny world filled with happiness. 🌷</p>
+        </div>
+
+        <div class="memory-card">
+            <div class="memory-art">💕😍🫂</div>
+            <h3>Little Hugs</h3>
+            <p>Sending you unlimited virtual hugs. 💝</p>
+        </div>
+
+        <div class="memory-card">
+            <div class="memory-art">🌸🌷🌸</div>
+            <h3>Sweet Moments</h3>
+            <p>Every little moment is special. 🥺</p>
+        </div>
+
+        <div class="memory-card">
+            <div class="memory-art">❤️❤️💗</div>
+            <h3>Forever Memories</h3>
+            <p>Our little world of smiles and love. 🧿</p>
+        </div>
+
+    </div>
+
+    <!-- Dudu and Bubu Love Note -->
+<section class="love-note-section">
+
+    <h2>A Little Note for You 💌</h2>
+
+    <div class="love-note-card">
+
+        <div class="note-icon">🐻💗🐰</div>
+
+        <h3>A Special Message!</h3>
+
+        <p id="loveNoteMessage">
+            A little surprise is waiting for you...
+        </p>
+
+        <button id="loveNoteButton">
+            Open Your Note 💗
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- 10 Things Section -->
+
+<section class="things-section">
+
+    <h2>10 Things I Want You to Know 💗</h2>
+
+    <p class="things-subtitle">
+        A few little reminders from my heart to yours. 🌷
+    </p>
+
+    <div class="things-container">
+
+        <div class="thing-card">
+            <span>01 💗</span>
+            <h3>You Are Special</h3>
+            <p>You have a special place in my little world.</p>
+        </div>
+
+        <div class="thing-card">
+            <span>02 🌸</span>
+            <h3>Your Smile Matters</h3>
+            <p>Your happiness always deserves a reason to shine.</p>
+        </div>
+
+        <div class="thing-card">
+            <span>03 🧿</span>
+            <h3>Stay Blessed</h3>
+            <p>I wish you endless happiness and beautiful days.</p>
+        </div>
+
+        <div class="thing-card">
+            <span>04 🫂</span>
+            <h3>You Are Appreciated</h3>
+            <p>Thank you for all the little things you do.</p>
+        </div>
+
+        <div class="thing-card">
+            <span>05 🧸</span>
+            <h3>Keep Being You</h3>
+            <p>Your little ways make you uniquely you.</p>
+        </div>
+
+        <div class="thing-card">
+            <span>06 🌷</span>
+            <h3>More Memories</h3>
+            <p>I hope we make many more beautiful memories.</p>
+        </div>
+
+        <div class="thing-card">
+            <span>07 💝</span>
+            <h3>You Deserve Happiness</h3>
+            <p>May your days be filled with lovely surprises.</p>
+        </div>
+
+        <div class="thing-card">
+            <span>08 🥺</span>
+            <h3>Never Doubt Yourself</h3>
+            <p>Always remember how valuable you are.</p>
+        </div>
+
+        <div class="thing-card">
+            <span>09 💌</span>
+            <h3>Thank You</h3>
+            <p>Thank you for being part of my journey.</p>
+        </div>
+
+        <div class="thing-card">
+            <span>10 😘</span>
+            <h3>One Last Thing</h3>
+            <p>Love uhhhhhh 3000, Bangaram!</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+</section>
+
+
+
+
+        </div>
+
+    </div>
+
+
+<!-- Music Player -->
+<section class="music-section">
+
+    <div class="music-icon">🎵</div>
+
+    <h2>A Little Music For You 💗</h2>
+
+    <p>
+        A little melody to make this diary even more special. 🌷
+    </p>
+
+    
+<audio id="diaryMusic" loop>
+    <source src="./music/Ammaadi.mp3" type="audio/mpeg">
+</audio>
+
+
+
+
+    <p class="music-note">
+        Enjoy this little melody! 🧸
+    </p>
+
+</section>
+
+
+
+<!-- Final Page Section -->
+<section class="final-section">
+
+    <div class="final-decoration">🧸 💗 🐼</div>
+
+    <h2>And That's Our Little World! 🌷</h2>
+
+    <p class="final-subtitle">
+        Even the smallest moments can become the sweetest memories.
+    </p>
+
+    <div class="final-card">
+        <h3>One Last Note For You 💌</h3>
+
+        <p>
+            Thank you for being a beautiful part of my journey.
+            No matter what each day brings, I hope you always
+            find reasons to smile, dream and stay happy. 💗
+        </p>
+
+        <p>
+            Here's to more laughter, silly conversations
+            and lovely memories ahead! 🧿
+        </p>
+
+        <div class="final-bears">🐻‍❄️ 💞 🐻</div>
+
+        <button id="finalSurpriseButton">
+            One Last Surprise 💝
+        </button>
+
+        <div id="finalSurpriseMessage">
+            <h3>Sending You Lots of Love! 💗</h3>
+            <p>Take care, stay happy and never forget how special you are! 🌸</p>
+            <h2>Love uhhhhhh 3000! 🧸</h2>
+        </div>
+    </div>
+
+    <p class="final-footer">
+        Made with lots of love and little pink hearts 💗
+    </p>
+
+</section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
